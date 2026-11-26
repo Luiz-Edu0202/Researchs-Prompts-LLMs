@@ -1,0 +1,7 @@
+Validação do Template
+
+- O resultado é utilizável com edição mínima?
+- O formato está como queria?
+- O tom está adequado para o contexto?
+- Falta alguma variável importante?
+- Precisa de adicionar exemplos(Few-Shot)?

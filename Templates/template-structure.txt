@@ -1,0 +1,16 @@
+Estrutura de Template
+
+Contexto: informação Fixa(sempre igual)
+
+Tarefa: Ação com [VARIÁVEIS] a preencher
+
+Persona: Que especialista a IA deve ser
+
+Formato: Estrutura do output desejado
+
+Tom: Atitude e registro da resposta
+
+Ténicas Avançadas(Opcional):
+Few-Shot / Chain-of-Thought/ Calibração
+
+Variáveis a Preencher [A] = __ [B] = __ [C] = __
