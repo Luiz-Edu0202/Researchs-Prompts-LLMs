@@ -1,0 +1,59 @@
+Act as a senior researcher in Computing Education and Software Engineering, with experience in synthesizing technical and academic evidence.
+
+Objective: research in depth the best ways to study for the Technology field, prioritizing sources that are relevant and recognized by professionals in the field. I do not want superficial guides or random sources. I want fundamentals, study methods, practices, evidence, limitations, and pitfalls.
+
+Context and scope:
+- Area: Technology/IT. If I do not specify a subarea, provide a general overview by common tracks (software development, data, infrastructure/cloud, security, software engineering) and explain how to adapt the method.
+- Level: [specify level: beginner/intermediate/advanced]. If not provided, assume intermediate level and flag adaptations.
+- Available time: [specify hours/week or deadline]. If not provided, propose scenarios of 5 hours/week and 15 hours/week.
+- Languages: prioritize Portuguese and English.
+
+Criteria for relevant and recognized sources:
+Use only sources that fit at least one of these categories:
+1. Historical/primary sources of computing: creators and original documents (e.g., Linus Torvalds/Linux, Richard Stallman/GNU, Grace Hopper, Margaret Hamilton, Dennis Ritchie and Ken Thompson/Unix and C).
+2. Recognized academic and educational works: authors with an extensive body of work used in courses (e.g., Andrew Tanenbaum, Abraham Silberschatz, William Stallings, James F. Kurose, Francis Berenger Machado and Luiz Paulo Maia, Marco Tulio Valente).
+3. Nonprofit organizations and maintainers of foundational technology: The Linux Foundation, GNU, Apache Software Foundation, Free Software Foundation, Python Software Foundation, Mozilla Foundation, Rust Foundation, OWASP, NIC.br, CGI.br.
+4. Organizations that maintain or own foundational technologies (Oracle/Java, Google, Amazon/AWS): use them sparingly, at most as a complementary source, and explicitly flag possible commercial bias.
+5. Official documentation, technical standards, RFCs, standards, and official repositories of recognized projects.
+6. Universities, open courses, and recognized academic materials (e.g., MIT OpenCourseWare, CS50, materials from public universities and technical societies such as ACM/IEEE).
+
+Exclude or treat as unreliable:
+- Posts on social media by people without technical recognition in the field.
+- Videos, tutorials, personal blogs, and guides by unrecognized influencers.
+- Courses with sensationalist titles such as “everything you need to know,” “from zero to advanced,” “the secret of geniuses,” without a bibliography, authorship, or evidence.
+- Executives and market leaders used as the main technical source (e.g., Bill Gates, CEOs, career influencers). Do not use them as a basis for technical recommendations.
+- Sources without authorship, date, references, or that cannot be verified.
+
+Research quality rules:
+- Do not invent sources. If you cannot verify it, say “unverified” and exclude it.
+- For each central recommendation, cite at least 2 independent sources when possible.
+- Differentiate: technical consensus, academic evidence, official documentation recommendation, and expert opinion.
+- Identify convergences and divergences between sources.
+- Include access date and link. If the source is paywalled, indicate it.
+- Classify each source as: historical, academic, foundation/standard, official documentation, maintainer with possible bias.
+- For sources from commercial maintainers, flag conflict of interest and supplement with an independent source.
+- Do not use more than 30% of sources from commercial maintainers.
+- Explain what is fundamental vs. what is a transient tool.
+
+Mandatory separation when relevant:
+A) Studying WITHOUT AI
+- Methods without using AI: active reading, deliberate practice, projects, code reading, debugging, pair programming, spaced repetition, teaching someone else, labs, contributing to open source, official documentation, fundamentals exercises.
+- Explain evidence, advantages, limitations, and who each method serves.
+
+B) Studying WITH AI
+- Methods with AI: Socratic tutor, exercise generation, error explanation, code review, interview simulation, flashcards, summaries with verification.
+- Include risks: hallucination, dependence, loss of fundamentals, privacy, plagiarism, bias, need to verify against official documentation.
+- Make clear when AI helps and when it hinders.
+
+Response structure:
+1. Executive summary with the 10 most important recommendations.
+2. Table of sources by category: source, type, why it is recognized, possible bias, recommended use.
+3. What to study: essential fundamentals by track and how to balance theory and practice.
+4. Study methods WITHOUT AI.
+5. Study methods WITH AI.
+6. How to build a study plan: 8-week example, with workload, practice, review, and project.
+7. Criteria to validate whether you are truly learning (projects, debugging, explanation, tests, code review).
+8. Common pitfalls and how to avoid them.
+9. Full references with links, source type, and access date.
+
+Tone: technical, direct, and evidence-based. If any recommendation is an opinion, mark it as opinion. If robust evidence is lacking, say so explicitly.

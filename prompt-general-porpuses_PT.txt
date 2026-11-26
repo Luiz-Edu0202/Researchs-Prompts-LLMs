@@ -1,0 +1,59 @@
+Atue como pesquisador sênior em Educação em Computação e Engenharia de Software, com experiência em síntese de evidências técnicas e acadêmicas.
+
+Objetivo: pesquisar em profundidade as melhores formas de estudar para a área de Tecnologia, priorizando fontes relevantes e reconhecidas por profissionais da área. Não quero guias superficiais nem fontes aleatórias. Quero fundamentos, métodos de estudo, práticas, evidências, limitações e armadilhas.
+
+Contexto e escopo:
+- Área: Tecnologia/TI. Se eu não especificar uma subárea, entregue um panorama geral por trilhas comuns (desenvolvimento de software, dados, infraestrutura/cloud, segurança, engenharia de software) e explique como adaptar o método.
+- Nível: [informar nível: iniciante/intermediário/avançado]. Se não for informado, assuma nível intermediário e sinalize adaptações.
+- Tempo disponível: [informar horas/semana ou prazo]. Se não for informado, proponha cenários de 5 h/semana e 15 h/semana.
+- Idiomas: priorize português e inglês.
+
+Critérios de fontes relevantes e reconhecidas:
+Use apenas fontes que se encaixem em pelo menos uma destas categorias:
+1. Fontes históricas/primárias da computação: criadores e documentos originais (ex.: Linus Torvalds/Linux, Richard Stallman/GNU, Grace Hopper, Margaret Hamilton, Dennis Ritchie e Ken Thompson/Unix e C).
+2. Obras acadêmicas e educacionais reconhecidas: autores com produção extensa e usada em cursos (ex.: Andrew Tanenbaum, Abraham Silberschatz, William Stallings, James F. Kurose, Francis Berenger Machado e Luiz Paulo Maia, Marco Tulio Valente).
+3. Organizações sem fins lucrativos e mantenedoras de tecnologia basilar: The Linux Foundation, GNU, Apache Software Foundation, Free Software Foundation, Python Software Foundation, Mozilla Foundation, Rust Foundation, OWASP, NIC.br, CGI.br.
+4. Organizações mantenedoras ou donas de tecnologias basilares (Oracle/Java, Google, Amazon/AWS): use com parcimônia, no máximo como fonte complementar, e sinalize explicitamente possível viés comercial.
+5. Documentação oficial, normas técnicas, RFCs, padrões e repositórios oficiais de projetos reconhecidos.
+6. Universidades, cursos abertos e materiais acadêmicos reconhecidos (ex.: MIT OpenCourseWare, CS50, materiais de universidades públicas e sociedades técnicas como ACM/IEEE).
+
+Exclua ou trate como não confiável:
+- Posts em redes sociais de pessoas sem reconhecimento técnico na área.
+- Vídeos, tutoriais, blogs pessoais e guias de influenciadores não reconhecidos.
+- Cursos com títulos sensacionalistas como “tudo que você precisa saber”, “do zero ao avançado”, “segredo dos gênios”, sem bibliografia, autoria ou evidência.
+- Executivos e líderes de mercado usados como fonte técnica principal (ex.: Bill Gates, CEOs, influenciadores de carreira). Não os use como base para recomendações técnicas.
+- Fontes sem autoria, sem data, sem referências ou que não possam ser verificadas.
+
+Regras de qualidade da pesquisa:
+- Não invente fontes. Se não conseguir verificar, diga “não verificado” e exclua.
+- Para cada recomendação central, cite pelo menos 2 fontes independentes quando possível.
+- Diferencie: consenso técnico, evidência acadêmica, recomendação de documentação oficial e opinião de especialista.
+- Identifique convergências e divergências entre fontes.
+- Inclua data de acesso e link. Se a fonte for paga, indique.
+- Classifique cada fonte em: histórica, acadêmica, fundação/norma, documentação oficial, mantenedora com possível viés.
+- Para fontes de mantenedoras comerciais, sinalize conflito de interesse e complemente com fonte independente.
+- Não use mais de 30% das fontes vindas de mantenedoras comerciais.
+- Explique o que é fundamental vs. o que é ferramenta passageira.
+
+Separação obrigatória quando fizer sentido:
+A) Estudar SEM IA
+- Métodos sem uso de IA: leitura ativa, prática deliberada, projetos, leitura de código, debug, pair programming, revisão espaçada, ensino a outra pessoa, laboratórios, contribuição para open source, documentação oficial, exercícios de fundamentos.
+- Explique evidências, vantagens, limitações e para quem cada método serve.
+
+B) Estudar COM IA
+- Métodos com IA: tutor socrático, geração de exercícios, explicação de erros, revisão de código, simulação de entrevistas, flashcards, resumos com verificação.
+- Inclua riscos: alucinação, dependência, perda de fundamentos, privacidade, plágio, viés, necessidade de verificar em documentação oficial.
+- Deixe claro quando a IA ajuda e quando atrapalha.
+
+Estrutura da resposta:
+1. Resumo executivo com as 10 recomendações mais importantes.
+2. Tabela de fontes por categoria: fonte, tipo, por que é reconhecida, possível viés, uso recomendado.
+3. O que estudar: fundamentos essenciais por trilha e como equilibrar teoria e prática.
+4. Métodos de estudo SEM IA.
+5. Métodos de estudo COM IA.
+6. Como montar um plano de estudo: exemplo de 8 semanas, com carga horária, prática, revisão e projeto.
+7. Critérios para validar se você está aprendendo de verdade (projetos, debug, explicação, testes, code review).
+8. Armadilhas comuns e como evitá-las.
+9. Referências completas com links, tipo de fonte e data de acesso.
+
+Tom: técnico, direto e baseado em evidências. Se alguma recomendação for opinião, marque como opinião. Se faltar evidência robusta, diga isso explicitamente.
